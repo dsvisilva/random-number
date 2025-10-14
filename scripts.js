@@ -11,4 +11,4 @@ function generateNumbers() {
     alert(result);
     }
 
-}
+} 
